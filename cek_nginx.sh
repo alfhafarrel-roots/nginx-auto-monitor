@@ -10,3 +10,4 @@ else
     echo "$(date): $SERVICE mati! Mencoba menyalakan kembali..." >> "$LOG_FILE"
     sudo systemctl start "$SERVICE" >> "$LOG_FILE" 2>&1
 fi
+# Script monitoring Nginx otomatis
